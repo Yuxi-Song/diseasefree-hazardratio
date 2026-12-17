@@ -6,9 +6,9 @@
 2. Embedded US 2024 mortality data and assumptions.
 3. The common multiplier used in the three bounds.
 4. Follow-up intervals defined by integer attained ages.
-5. Exact calculation of R(tau).
+5. Exact calculation of R($\tau$).
 6. Weibull disease models and calibration of their intercepts.
-7. Numerical integration for G(theta,tau), with separate restricted means.
+7. Numerical integration for G($\theta$,$\tau$), with separate restricted means.
 8. Numerical values for all three figures.
 9. Drawing and saving the figures.
 10. Reproduction of manuscript numbers and additional tables.
@@ -38,7 +38,7 @@ absolute and relative tolerances of 1e-11. R is calculated using exact
 exponential-survival interval integrals. The 0.1-year baseline-age plotting
 grid is separate from the adaptive integration in follow-up time.
 
-P(theta) in the paper denotes the actual gain as a percentage of R(tau).
+P(theta) in the paper denotes the actual gain as a percentage of R($\tau$).
 Figure 1 plots its upper bound, not actual P(theta). The code preserves this
 distinction: bound_multiplier() is the bound's multiplier; the additional
 actual-means table reports actual_P_percent for the disease models.
