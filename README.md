@@ -18,9 +18,7 @@
 **KEY MORTALITY AND MODEL ASSUMPTIONS**
 
 The data are unadjusted US male and female 2024 mx central death rates from
-the Human Mortality Database files accessed April 2026. The original files'
-headers and SHA256 identifiers are recorded in source_record.json.
-Each mx is treated as a constant instantaneous hazard within its attained-age
+the Human Mortality Database files accessed April 2026. Each mx is treated as a constant instantaneous hazard within its attained-age
 year, giving exponential survival within that year. Rates update at integer
 attained ages; no linear interpolation is applied. The qx annual death
 probabilities are not used. The fixed 2024 period rates apply throughout
