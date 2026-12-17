@@ -1,21 +1,7 @@
 # diseasefree-hazardratio
 
-QUICK START
-1. Extract this ZIP into a folder of your choice.
-2. Open Reproduce_Gains_Figures_and_Text.R in RStudio and click Source.
-   Alternatively, in a terminal run:
-       Rscript Reproduce_Gains_Figures_and_Text.R
-3. Open gains_outputs/ next to the script to see the results.
-
-An optional output directory can be supplied from a terminal:
-    Rscript Reproduce_Gains_Figures_and_Text.R "path/to/output"
-
-The R script is self-contained. It uses only packages supplied with R and
-embeds the archived mortality inputs. No data download or package installation
-is required. The separate CSV provides the same mortality data for inspection.
-Running the script regenerates its output files. It does not edit the manuscript.
-
 HOW THE R CODE IS ORGANIZED
+
 1. Output location and numerical settings.
 2. Embedded US 2024 mortality data and assumptions.
 3. The common multiplier used in the three bounds.
@@ -30,6 +16,7 @@ HOW THE R CODE IS ORGANIZED
 12. Results report and R session information.
 
 KEY MORTALITY AND MODEL ASSUMPTIONS
+
 The data are unadjusted US male and female 2024 mx central death rates from
 the Human Mortality Database files accessed April 2026. The original files'
 headers and SHA256 identifiers are recorded in source_record.json.
@@ -57,6 +44,7 @@ distinction: bound_multiplier() is the bound's multiplier; the additional
 actual-means table reports actual_P_percent for the disease models.
 
 WHAT THE OUTPUT FILES CONTAIN
+
 Figure_1.pdf, Figure_2.pdf, Figure_3.pdf
     Vector versions of the regenerated figures.
 Figure_1.png, Figure_2.png, Figure_3.png
