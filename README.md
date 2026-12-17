@@ -1,6 +1,6 @@
 # diseasefree-hazardratio
 
-HOW THE R CODE IS ORGANIZED
+**HOW THE R CODE IS ORGANIZED**
 
 1. Output location and numerical settings.
 2. Embedded US 2024 mortality data and assumptions.
@@ -15,7 +15,7 @@ HOW THE R CODE IS ORGANIZED
 11. Internal numerical consistency checks in R.
 12. Results report and R session information.
 
-KEY MORTALITY AND MODEL ASSUMPTIONS
+**KEY MORTALITY AND MODEL ASSUMPTIONS**
 
 The data are unadjusted US male and female 2024 mx central death rates from
 the Human Mortality Database files accessed April 2026. The original files'
@@ -43,7 +43,7 @@ Figure 1 plots its upper bound, not actual P(theta). The code preserves this
 distinction: bound_multiplier() is the bound's multiplier; the additional
 actual-means table reports actual_P_percent for the disease models.
 
-WHAT THE OUTPUT FILES CONTAIN
+**WHAT THE OUTPUT FILES CONTAIN**
 
 Figure_1.pdf, Figure_2.pdf, Figure_3.pdf
     Vector versions of the regenerated figures.
