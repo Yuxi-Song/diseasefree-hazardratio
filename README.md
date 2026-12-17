@@ -43,36 +43,36 @@ actual-means table reports actual_P_percent for the disease models.
 
 **WHAT THE OUTPUT FILES CONTAIN**
 
-Figure_1.pdf, Figure_2.pdf, Figure_3.pdf
+**Figure_1.pdf, Figure_2.pdf, Figure_3.pdf:**
     Vector versions of the regenerated figures.
     
-Figure_1.png, Figure_2.png, Figure_3.png
+**Figure_1.png, Figure_2.png, Figure_3.png:**
     300-dpi figures when a PNG device is available in the user's R installation.
     
-figure1_values.csv, figure2_values.csv, figure3_values.csv
+**figure1_values.csv, figure2_values.csv, figure3_values.csv:**
     Values used to draw each figure.
     
-manuscript_numbers.csv
+**manuscript_numbers.csv:**
     All 31 checks of numerical findings and rounded coefficients in the
     introduction, Sections 3-5, and Figure 3 legend. It shows the calculated
     value, manuscript value, stated precision, and whether they agree within
     rounding. The code checks calculated findings; references, section numbers,
     and externally reported trial findings are not recalculated.
     
-weibull_parameters.csv
+**weibull_parameters.csv:**
     Full-precision regression coefficients, shapes, and calibration inputs.
     
-actual_means_and_gains.csv
+**actual_means_and_gains.csv:**
     Untreated and treated means, G, R, the bound, and actual P at selected ages.
     
-selected_age_bounds.csv
+**selected_age_bounds.csv:**
     Bounds for both sexes and all Figure 2 hazard ratios at ages 60,70,80,90,95.
     
-age70_interval_contributions_curveA.csv
+**age70_interval_contributions_curveA.csv:**
     Mortality rates and each follow-up interval's contribution to R and G.
     
-session_info.txt
+**session_info.txt:**
     R version, operating system and software information for that run.
     
-mortality_inputs_used.csv
+**mortality_inputs_used.csv:**
     The exact mortality inputs extracted from the embedded table for that run.
